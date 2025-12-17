@@ -1,0 +1,89 @@
+/* src/styles/form_pago_envio.css */
+
+.form-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff6fa;
+  border-radius: 22px;
+  box-shadow: 0 4px 12px rgba(255, 150, 170, 0.25);
+  font-family: "Poppins", sans-serif;
+}
+
+.form-container h3 {
+  color: #d06992;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.form-container p {
+  color: #7f4963;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #fbe1eb;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+  background: white;
+  color: #7f4963;
+  transition: border-color 0.3s;
+}
+
+.form-container input:focus {
+  outline: none;
+  border-color: #e8b3c9;
+  box-shadow: 0 0 0 3px rgba(232, 179, 201, 0.2);
+}
+
+.form-container input::placeholder {
+  color: #b395a4;
+}
+
+.total-pagar {
+  text-align: center;
+  color: #a83863;
+  font-size: 1.4rem;
+  margin: 25px 0;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #fbe1eb;
+}
+
+.btn-confirmar {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: #d57ea4;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-confirmar:hover {
+  background: #c16990;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(213, 126, 164, 0.4);
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .form-container input {
+    font-size: 0.95rem;
+  }
+}
